@@ -10,19 +10,6 @@
 
 </div>
 
----
-
-## 👨‍💻 About Me
-
-- 💻 Full-stack & RPA Developer.
-- 🐍 Back-end development with Python, FastAPI, and Django.
-- ⚛️ Front-end development with JavaScript, React.js/Next.js, TypeScript.
-- 🤖 Process automation using RPA.
-- 🗄️ Experience with SQLite, MySQL, and PostgreSQL.
-- 🔗 REST API development and system integration.
-- 📈 Passionate about automation, software architecture, and UI/UX.
----
-
 # 🛠 Tecnologias
 
 ## Linguagens
