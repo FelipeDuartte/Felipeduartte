@@ -34,13 +34,19 @@
 ## Frameworks e Ferramentas
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,git,github,django,react,next"/>
+<img src="https://skillicons.dev/icons?i=fastapi,git,react,next,aws"/>
+</p>
+
+## Back end
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma"/>
 </p>
 
 ## Banco de Dados
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgresql"/>
 </p>
 
 ---
